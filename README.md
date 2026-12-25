@@ -1,4 +1,10 @@
-# reLCS
+# reLCS Legacy
+
+> **This is the previous reLCS, kept for reference.** The current one is [reLCS](https://github.com/Polarrrris/reLCS):
+> decompiled from the PS2 version itself, it uses the files of the disc without conversion. Game files converted for this
+> version and its saves don't work there.
+>
+> **這是舊版 reLCS，僅供參考。** 目前的版本是 [reLCS](https://github.com/Polarrrris/reLCS)，直接由 PS2 版反編譯而來，不需要轉換遊戲檔案。
 
 reLCS (GTA Liberty City Stories, reverse engineered) for Linux and handhelds, with SDL2 and librw's
 Vulkan renderer. Built on [reLCS-PS3](https://github.com/stingziz0u/reLCS-PS3), the most complete
@@ -18,7 +24,7 @@ ARM handheld needs:
 
 Played on Linux x86_64 with GLFW/GL3 and SDL2 + OpenGL ES, and on the R36S (aarch64, Mali-G31) with
 SDL2 + Vulkan and SDL2 + OpenGL ES. Saves use the game's native layout, as on the 3DS and PS3, and
-move between PC and the R36S. For the R36S / PortMaster package, see [reLCS-vulkan](https://github.com/Polarrrris/reLCS-vulkan).
+move between PC and the R36S. For the R36S / PortMaster package, see [reLCS-Legacy-PortMaster](https://github.com/Polarrrris/reLCS-Legacy-PortMaster).
 
 No game data is included.
 
