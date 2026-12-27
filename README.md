@@ -3,8 +3,6 @@
 > **This is the previous reLCS, kept for reference.** The current one is [reLCS](https://github.com/Polarrrris/reLCS):
 > decompiled from the PS2 version itself, it uses the files of the disc without conversion. Game files converted for this
 > version and its saves don't work there.
->
-> **這是舊版 reLCS，僅供參考。** 目前的版本是 [reLCS](https://github.com/Polarrrris/reLCS)，直接由 PS2 版反編譯而來，不需要轉換遊戲檔案。
 
 reLCS (GTA Liberty City Stories, reverse engineered) for Linux and handhelds, with SDL2 and librw's
 Vulkan renderer. Built on [reLCS-PS3](https://github.com/stingziz0u/reLCS-PS3), the most complete
